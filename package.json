@@ -1,0 +1,5 @@
+{
+  "name": "actor-1-scraper",
+  "version": "0.0.1",
+  "scripts": { "start": "python main.py" }
+}

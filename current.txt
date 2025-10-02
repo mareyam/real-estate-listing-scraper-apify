@@ -1,0 +1,14 @@
+
+
+get all records
+get all videos
+get all virtualtour(crashed)
+
+
+// {
+// 	"actorSpecification": 1,
+// 	"name": "weekly-listings",
+// 	"version": "0.0",
+// 	"buildTag": "latest",
+// 	"environmentVariables": {}
+// }
